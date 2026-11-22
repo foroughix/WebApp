@@ -180,7 +180,7 @@
 		$result = array(); 
 		for ($i = 0; $i < $number; $i++)
 		{
-			$random = rand(0, $stringNumber);
+			$random = random_int(0, $stringNumber);
 			$result[] = $string[$random];
 		}
 		if ($uniq == true)
